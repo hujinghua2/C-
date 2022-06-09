@@ -1,0 +1,7 @@
+﻿  main4.cpp
+  ODU.cpp
+D:\C++文件\多态\ODU.cpp(42,9): warning C4244: “return”: 从“float”转换到“int”，可能丢失数据
+D:\C++文件\多态\ODU.cpp(47,18): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+  ODU335.cpp
+  正在生成代码...
+  项目14 多态_线程.vcxproj -> D:\C++文件\项目14 多态_线程\Debug\项目14 多态_线程.exe
