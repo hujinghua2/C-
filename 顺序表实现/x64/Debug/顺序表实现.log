@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\C++文件\顺序表实现\main.cpp(102): warning C4715: “input”: 不是所有的控件路径都返回值
+D:\C++文件\顺序表实现\main.cpp(121): warning C4715: “input_tail”: 不是所有的控件路径都返回值
+  顺序表实现.vcxproj -> D:\C++文件\顺序表实现\x64\Debug\顺序表实现.exe
